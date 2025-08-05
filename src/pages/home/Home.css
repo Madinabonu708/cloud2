@@ -1,0 +1,98 @@
+.container .hero{
+    display: flex;
+    align-items: center;
+    padding: 130px 0px;
+    justify-content: space-between;
+}
+.home3{
+    margin-top:-250px ;
+}
+.home4{
+    margin-top: -210px;
+}
+.home1{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 200px;
+}
+.home2 h1{
+font-size: 70px;
+margin-bottom: 40px;
+}
+.home2 button{
+    background-color: #F5900D;
+    color: white;
+    padding: 15px 50px;
+    border: none;
+}
+ .hero3 img{
+    filter: grayscale(100%);
+  }
+  .section2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 100px 0px;
+  }
+
+  .sc2info p{
+color: grey;
+margin-bottom: 30px;
+  }
+
+  .sc2info .orange{
+    color: #F5900D;
+  }
+  .sc2info h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+  }
+  .sc2info h1 span{
+color: #F5900D;
+  }
+  .sc2info button{
+    background-color: #F5900D;
+    color: white;
+    padding: 15px 50px;
+    border: none;
+    transition: all .3s ease;
+  }
+  .sc2info button:hover{
+    transform: scale(1.1);
+    background-color: aliceblue;
+    color: #F5900D;
+  }
+  .section3{
+    padding: 50px 0px;
+  }
+  .section3 h1{
+    font-size: 150px;
+    display: flex;
+   
+  }
+  .section3 img{
+    width: 1200px;
+  }
+.section1 img{
+width: 1200px;
+}
+
+.section4 .title{
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section4 .title p{
+    color: gray;
+    margin-bottom: 20px;
+}
+.section4 .title h1{
+    font-size: 50px;
+}
+.section4 .title h1 span{
+    color: #F5900D;
+    margin-bottom: 30px;
+}
+  

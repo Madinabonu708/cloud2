@@ -1,0 +1,26 @@
+.links{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+.links a:hover{
+    color: #F5900D;
+    transform: scale(1.1);
+}
+nav{
+    background-color: transparent;
+}
+nav .container{
+    display: flex;
+    align-items: center;
+    gap: 300px;
+    padding: 30px 10px;
+    position: fixed;
+    background-color: transparent;
+    left: 20px;
+}

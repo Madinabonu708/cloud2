@@ -1,0 +1,59 @@
+footer{
+    margin-top: 100px 0px;
+    padding: 200px 0px;
+}
+.ftop{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+.fleft p{
+color: grey;
+font-size: 25px;
+}
+.fleft h1{
+    font-size: 45px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.fmain{
+    display: flex;
+    justify-content: space-between;
+}
+.fright p{
+   color: grey;
+   font-size: 20px;
+   margin-bottom: 10px;
+
+}
+.connect{
+    display: flex;
+   gap: 30px;
+}
+.finput{
+    display: flex;
+    background-color:white ;
+    justify-content: space-between;
+    height: 50px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.finput input{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    width: 200px;
+    padding: 10px;
+}
+.finput button{
+    background-color: #F5900D;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+
+.fmain{
+    padding: 150px 20px;
+}
